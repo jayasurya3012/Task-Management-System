@@ -1,0 +1,82 @@
+# ── Build outputs ────────────────────────────────────────────────────────────
+dist/
+tmp/
+out-tsc/
+build/
+
+# ── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Environment & secrets ────────────────────────────────────────────────────
+# All .env variants are ignored — only the .env.example template is committed
+.env
+.env.*
+!.env.example
+apps/api/.env
+apps/api/.env.*
+!apps/api/.env.example
+
+# ── NX cache & workspace data ────────────────────────────────────────────────
+.nx/cache
+.nx/workspace-data
+.nx/polygraph
+
+# ── Angular ──────────────────────────────────────────────────────────────────
+.angular/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log
+yarn-error.log
+lerna-debug.log
+logs/
+
+# ── Test & coverage ──────────────────────────────────────────────────────────
+coverage/
+test-output/
+*.lcov
+.nyc_output/
+
+# ── OS files ─────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDEs ─────────────────────────────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# VSCode — commit shared settings, ignore personal overrides
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.vscode/*.code-snippets
+
+# ── Claude / AI tooling ──────────────────────────────────────────────────────
+.claude/worktrees
+.claude/settings.local.json
+.cursor/rules/nx-rules.mdc
+.github/instructions/nx.instructions.md
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+.sass-cache/
+connect.lock
+libpeerconnection.log
+typings/
+__screenshots__/
+*.tsbuildinfo
